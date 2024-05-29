@@ -2,7 +2,7 @@ Welcome to the hpc-spack wiki!
 
 This collects some of the initial design decisions and considerations we had when creating spacksites.
 
-Also the method for using personal Spack installs on our clusters without use of spacksites.
+Also the method for using [personal Spack installs on our clusters without use of spacksites](../Personal-Spack-install-on-cluster-(non%E2%80%90spacksites)).
 
 ## Other site setups
 
