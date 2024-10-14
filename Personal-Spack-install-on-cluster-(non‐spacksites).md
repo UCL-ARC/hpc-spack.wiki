@@ -3,7 +3,8 @@
 This is for non-spacksites-managed personal Spack use on our clusters.
 
 ```
-git clone -c feature.manyFiles=true https://github.com/spack/spack.git
+# Clone a specific release - you could use master, but on your own head be it.
+git clone -c feature.manyFiles=true --depth=2 https://github.com/spack/spack.git --branch v0.22.2
 ```
 
 A script to load the SCLs which will make Python 3.8 and GCC 11.2 available to you on the nodes:
